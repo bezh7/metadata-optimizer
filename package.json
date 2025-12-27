@@ -1,0 +1,32 @@
+{
+  "name": "metadata-optimizer",
+  "version": "1.0.0",
+  "description": "Automated testing framework for optimizing GPT app metadata",
+  "main": "dist/index.js",
+  "scripts": {
+    "build": "tsc",
+    "start": "ts-node src/index.ts",
+    "auth": "ts-node src/index.ts auth",
+    "run:test": "ts-node src/index.ts run",
+    "export": "ts-node src/index.ts export"
+  },
+  "keywords": [
+    "chatgpt",
+    "metadata",
+    "testing",
+    "automation",
+    "playwright"
+  ],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "commander": "^12.1.0",
+    "dotenv": "^17.2.3",
+    "playwright": "^1.49.0"
+  },
+  "devDependencies": {
+    "@types/node": "^22.10.1",
+    "ts-node": "^10.9.2",
+    "typescript": "^5.7.2"
+  }
+}
